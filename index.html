@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0b1015">
+<meta name="description" content="太平哥自建的行情台：实时币价、资金费率、持仓量、异动雷达，外加影视音乐与小工具。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="太平哥的 CRYPTO.AI 行情台">
+<meta property="og:title" content="太平哥的 CRYPTO.AI 行情台">
+<meta property="og:description" content="太平哥自建的行情台：实时币价、资金费率、持仓量、异动雷达，外加影视音乐与小工具。">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="太平哥的 CRYPTO.AI 行情台">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CRYPTO.AI">
@@ -12,7 +19,7 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-<title>CRYPTO.AI</title>
+<title>太平哥的 CRYPTO.AI 行情台</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   :root{
@@ -1280,7 +1287,7 @@
 
 <div class="mask" id="sideMask"></div>
 <div class="side" id="side">
-  <div class="side-brand"><span class="logo">₿</span><span class="nm">CRYPTO.AI</span><span class="tag">REALTIME DESK</span></div>
+  <div class="side-brand"><span class="logo">₿</span><span class="nm">CRYPTO.AI</span><span class="tag">太平哥 · 自建</span></div>
   <div class="side-scroll">
     <div class="side-grp" data-grp="hm" style="padding-top:2px;padding-bottom:6px">
       <div class="side-item" data-tab="home"><span class="ic">🏠</span>主页</div>
@@ -13029,6 +13036,13 @@
   /* 每改一版就往上加一条：v 跟 BUILD 同步，points 写这次动了什么、修了什么 bug。
      kind：新增 / 修复 / 优化 / 口径。早期版本按功能上线时间整理，细节可能不全。 */
   var LOG = [
+    {v:'2026-12-30.130', d:'12-30 09:16', kind:'优化', t:'给站点挂上署名：浏览器标题、侧栏、分享卡片都写「太平哥」', p:[
+        '浏览器标签页标题改成「太平哥的 CRYPTO.AI 行情台」，收藏夹、桌面图标、任务栏里一眼看得出是谁的站',
+        '侧栏顶部品牌行右边那行小字，从「REALTIME DESK」改成「太平哥 · 自建」',
+        '补了分享预览信息：把网址发到群里或微信，卡片标题会是「太平哥的 CRYPTO.AI 行情台」，附一句站点说明',
+        '同时上了 GitHub Pages 版本，地址带自己的名字；页面里所有令牌与密码已剔除，公开也不会漏',
+        '提醒一句：页面是公开的，谁都能看源码，所以别把令牌、密码写进页面里，要用就存在本机浏览器'
+      ]},
     {v:'2026-12-30.129', d:'12-30 08:30', kind:'新增', t:'加了「保险箱」：登录后才能进，还要再输一次口令，账号密码加密存在本机', p:[
         '侧栏「设置」最上面多了一项「🔐 保险箱 · 密码本」。没登录看不到里面任何东西，只会看到一句「要登录才进得来」',
         '登录之后还要再输一次「保险箱口令」——这个口令跟登录密码无关，只有你自己知道，忘了就只能清空重建',
@@ -15444,7 +15458,7 @@
       };
     });
   }
-  var BUILD = '2026-12-30.129';
+  var BUILD = '2026-12-30.130';
   var EV_TTL = 300000;
   var EV_AKEY = 'coinprices.evann.v4';
   var EV_MKEY = 'coinprices.evmacro.v4';
