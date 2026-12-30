@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14">
+<title>CRYPTO.AI · 入口</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;min-height:100%}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:radial-gradient(1200px 600px at 50% -10%,#16243a 0%,#0b0e14 55%,#07080c 100%);
+  color:#e7ecf5;display:flex;align-items:center;justify-content:center;
+  padding:28px 18px;min-height:100vh;
+}
+.wrap{width:100%;max-width:460px}
+.logo{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.mark{
+  width:46px;height:46px;border-radius:14px;flex:0 0 auto;
+  background:linear-gradient(135deg,#f0b90b,#ff8a00);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:22px;color:#141414;
+  box-shadow:0 8px 24px rgba(240,185,11,.28)
+}
+h1{font-size:23px;margin:0;letter-spacing:.5px}
+.sub{font-size:12.5px;color:#8b96a8;margin-top:3px}
+.card{
+  background:rgba(255,255,255,.045);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:18px;padding:18px;margin-bottom:14px;
+  backdrop-filter:blur(6px)
+}
+.btn{
+  display:flex;align-items:center;justify-content:space-between;
+  text-decoration:none;color:#0b0e14;font-weight:700;font-size:16px;
+  background:linear-gradient(135deg,#f0b90b,#ffb300);
+  padding:16px 18px;border-radius:14px;
+  box-shadow:0 10px 26px rgba(240,185,11,.22);
+  transition:transform .12s ease
+}
+.btn:active{transform:scale(.985)}
+.btn .arrow{font-size:18px;opacity:.75}
+.hint{font-size:12.5px;color:#8b96a8;line-height:1.65;margin:12px 2px 0}
+.row{display:flex;justify-content:space-between;font-size:13px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.07)}
+.row:last-child{border-bottom:0}
+.k{color:#8b96a8}
+.v{color:#dfe6f2;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:rgba(240,185,11,.14);color:#f0b90b;border:1px solid rgba(240,185,11,.3)}
+.foot{font-size:11.5px;color:#5f6a7d;text-align:center;margin-top:20px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">
+    <div class="mark">₿</div>
+    <div>
+      <h1>CRYPTO.AI</h1>
+      <div class="sub">行情 · 工具 · 影视音乐 · 自用</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <a class="btn" href="https://crypto-ai-c1m.pages.dev/app">
+      <span>进入站点</span><span class="arrow">→</span>
+    </a>
+    <div class="hint">
+      GitHub Pages 只做入口页，功能完整的版本一直在 Cloudflare Pages 上。
+      国内网络下 Cloudflare 通常比 github.io 更通。
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row"><span class="k">主站地址</span><span class="v">crypto-ai-c1m.pages.dev</span></div>
+    <div class="row"><span class="k">当前版本</span><span class="v"><span class="badge">v2026-12-30.129</span></span></div>
+    <div class="row"><span class="k">源码备份</span><span class="v">GitHub 私有仓库</span></div>
+    <div class="row"><span class="k">数据存放</span><span class="v">仅本机浏览器</span></div>
+  </div>
+
+  <div class="foot">
+    这个页面由 GitHub Pages 托管，内容全部公开，因此不放任何令牌、密码或私有数据。<br>
+    真正的源码和推送密钥在私有仓库 crypto-ai-backup 里。
+  </div>
+</div>
+</body>
+</html>
